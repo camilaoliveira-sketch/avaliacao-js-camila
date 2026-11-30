@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pedidos da Papelaria</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="cartao">
+        <h1>Pedidos da Papelaria</h1>
+        <p>Preencha os dados para gerar o pedido.</p>
+
+        <form id="form-pedido">
+
+            <label for="cliente">Nome do cliente:</label>
+            <input type="text" id="cliente" placeholder="Digite o nome">
+
+            <label for="cpf">CPF:</label>
+            <input type="text" id="cpf" placeholder="000.000.000-00">
+
+            <label for="produto">Produto:</label>
+            <input type="text" id="produto" placeholder="Digite o produto">
+
+            <label for="preco">Preço:</label>
+            <input type="text" id="preco" placeholder="R$ 34,99">
+
+            <label for="quantidade">Quantidade:</label>
+            <input type="number" id="quantidade" placeholder="Digite a quantidade">
+
+            <button type="submit" id="btn-gerar">Gerar pedido</button>
+
+        </form>
+
+        <p id="erro"></p>
+
+        <section id="resultado"></section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
